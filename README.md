@@ -1,6 +1,6 @@
 # trellis-skills
 
-Multi-agent coordination skills for [Trellis](https://github.com/trentbrew/trellis) — the graph-native version control system.
+Agent skills for [Trellis](https://github.com/trentbrew/trellis) — the graph-native version control system.
 
 ## Install
 
@@ -12,7 +12,7 @@ Or install specific skills:
 
 ```bash
 npx skills add trentbrew/trellis-skills --skill trellis-agent-pipeline --agent opencode
-npx skills add trentbrew/trellis-skills --skill trellis-handoffs --agent opencode
+npx skills add trentbrew/trellis-skills --skill trellis-vcs --agent opencode
 ```
 
 ## Skills
@@ -51,11 +51,24 @@ Adversarial review roles that operate as macro hops within the pipeline:
 |-------|-------------|
 | `trellis-handoffs` | Shared baton-pass protocol — message envelope, status codes, routing rules |
 
+### VCS
+
+| Skill | Description |
+|-------|-------------|
+| `trellis-vcs` | Branches, milestones, issues, Idea Garden, semantic diffs, decision traces |
+
 ### Graph
 
 | Skill | Description |
 |-------|-------------|
+| `trellis-graph` | Graph CRUD, MCP tools, entity architecture, EQL-S querying |
 | `semantic-linking` | When and how to create semantic links between entities in the Trellis graph |
+
+### UI
+
+| Skill | Description |
+|-------|-------------|
+| `uithing` | UI component system — shadcn-style primitives for Trellis Studio |
 
 ## Usage
 
