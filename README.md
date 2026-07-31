@@ -1,6 +1,6 @@
-# trellis-skills
+# Trellis Agent Skills
 
-Agent skills for [Trellis](https://github.com/trentbrew/trellis) — the graph-native version control system.
+Reusable AI agent skills for interacting with **Trellis** — the local-first Agentic State Engine.
 
 ## Install
 
@@ -8,18 +8,15 @@ Agent skills for [Trellis](https://github.com/trentbrew/trellis) — the graph-n
 npx skills add trentbrew/trellis-skills --agent opencode
 ```
 
-Or install specific skills:
+Or via the trellis CLI:
 
 ```bash
-npx skills add trentbrew/trellis-skills --skill trellis-agent-pipeline --agent opencode
-npx skills add trentbrew/trellis-skills --skill trellis-vcs --agent opencode
+trellis skills
 ```
 
 ## Skills
 
 ### Agent Pipeline
-
-The core multi-agent coordination roles. These skills define how agents collaborate through the Trellis pipeline:
 
 | Skill | Role | Description |
 |-------|------|-------------|
@@ -36,8 +33,6 @@ The core multi-agent coordination roles. These skills define how agents collabor
 | `trellis-agent-manager` | AgentE | Maintains agent infrastructure (hooks, skills, profiles) |
 
 ### Sub-pipeline Critics
-
-Adversarial review roles that operate as macro hops within the pipeline:
 
 | Skill | Description |
 |-------|-------------|
@@ -68,19 +63,12 @@ Adversarial review roles that operate as macro hops within the pipeline:
 
 | Skill | Description |
 |-------|-------------|
-| `uithing` | UI component system — shadcn-style primitives for Trellis Studio |
+| `uithing` | UI component system for Trellis Studio |
 
-## Usage
+## Syncing
 
-Once installed, the skills are loaded automatically by OpenCode. Bind a role with:
+This directory is the source of truth. To push updates to the `trentbrew/trellis-skills` repo:
 
+```bash
+./scripts/sync-skills.sh --push
 ```
-/trellis-role pipeline
-/trellis-role strategist
-/trellis-role architect
-/tr-pipeline on
-```
-
-## License
-
-MIT
