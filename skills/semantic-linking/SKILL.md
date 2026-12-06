@@ -5,6 +5,8 @@ description: Teaches agents when and how to create, suggest, or skip semantic li
 
 # Skill: Semantic Linking
 
+> **Host note (TurtleOS):** On hosts running the three-tier TurtleOS global graph (`global-graph` + read-only v1 MCP), `trellis_store_mutate` and `trellis_store_query` are **not** registered. Load `global-graph` and `dot-connecting` instead: query via `turtle-graph` / `trellis-hub` (`query_graph`), and route durable collection/link writes through `turtle shell` (`collection add`, `collection set`, `link`).
+
 Semantic linking connects entities in the Trellis graph via typed edges, enabling
 traversal, discovery, and context injection. Use WikiLinks (`[[type:slug]]`) in
 markdown body fields and typed references in entity metadata.
